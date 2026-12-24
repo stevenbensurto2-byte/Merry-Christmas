@@ -118,6 +118,36 @@
             pointer-events: none;
         }
 
+        #page2 p {
+            position: relative;
+            max-width: 28em;
+            padding: 34px 28px;
+            border: 1px solid rgba(255, 209, 102, .55);
+            border-radius: 24px;
+            background: rgba(255, 246, 233, .08);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, .18);
+        }
+
+        #page2 p::before,
+        #page2 p::after {
+            position: absolute;
+            color: #ffb7c5;
+            font-size: 1.2rem;
+            text-shadow: 0 0 10px rgba(255, 183, 197, .55);
+        }
+
+        #page2 p::before {
+            content: "✿";
+            top: 8px;
+            left: 14px;
+        }
+
+        #page2 p::after {
+            content: "❀";
+            right: 14px;
+            bottom: 8px;
+        }
+
         @keyframes blink {
             to {
                 opacity: .15;
